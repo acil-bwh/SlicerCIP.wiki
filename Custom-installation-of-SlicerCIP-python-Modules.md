@@ -23,13 +23,13 @@ You can perform an installation of the latest SlicerCIP modules as follows
 
 Then
 
-4.3.1 Add CIP_Common: Select the folder "CIP_Common" and click on "Choose""
-4.3.2 Repeat the steps above to choose any other module by selecting the corresponding folder. The available modules are:
-* CIP_BodyComposition
-* CIP_LesionModel
-* CIP_MIPViewer
-* CIP_PAARatio
-* CIP_TracheaStentPlanning
+   4.3.1 Add CIP_Common: Select the folder "CIP_Common" and click on "Choose""
+   4.3.2 Repeat the steps above to choose any other module by selecting the corresponding folder. The available modules are:
+     * CIP_BodyComposition
+     * CIP_LesionModel
+     * CIP_MIPViewer
+     * CIP_PAARatio
+     * CIP_TracheaStentPlanning
 
 4.4 Click on OK under Setting and Restart Slicer. 
 
