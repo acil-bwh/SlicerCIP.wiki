@@ -4,7 +4,7 @@ You can perform an installation of the latest SlicerCIP modules as follows
 
 2. Download the source code for [SlicerCIP] (https://github.com/acil-bwh/SlicerCIP/archive/develop.zip) and unzip the bundle in a local folder.
 
-*NOTE: You are downloading the developer's version of SlicerCIP, some components might not work properly as they still are work under progress. Just bear with us.
+* NOTE: You are downloading the developer's version of SlicerCIP, some components might not work properly as they still are work under progress. Just bear with us.
 
 3. Launch Slicer
 
