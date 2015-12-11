@@ -24,6 +24,7 @@ Then
 
    4.3.1. Add CIP_Common: Select the folder "CIP_Common" and click on "Choose""
    4.3.2. Repeat the steps above to choose any other module by selecting the corresponding folder. The available modules are:
+     
      * CIP_BodyComposition
      * CIP_LesionModel
      * CIP_MIPViewer
